@@ -1,0 +1,12 @@
+# 忽略预训练模型文件夹
+pretrained/
+
+# 忽略训练保存的模型文件夹
+models/
+
+# 忽略日志
+logs/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
